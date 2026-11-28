@@ -1,0 +1,10 @@
+#Creating database named as Inventory
+Create Database If not exists Inventory;
+Use Inventory;
+#Creating table Inventory;
+Create table if not exists Inventory ( FoodItemId int Primary Key, FoodName Varchar(30) Not Null, FoodPrice Decimal (10,2) Default (5), FoodQuantity Decimal (10,2) Not Null); 
+#Describing Inventory
+Describe Inventory;
+#Inserting values
+INSERT INTO Inventory (FoodItemId,FoodName, FoodPrice, FoodQuantity) values (101,"Dosa", Default, 3),(143,"Mushroom Briyani", 247.7, 1),(123,"Butter Naan", 77.7, 5),(144,"Panner Butter Masala",160.79,1);
+SELECT * FROM Inventory;
